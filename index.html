@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | BodymakeCoach</title>
+<meta name="description" content="筋トレ記録アプリ BodymakeCoach のプライバシーポリシー">
+<style>
+  :root {
+    --ink: #1e293b;
+    --sub: #64748b;
+    --line: #e2e8f0;
+    --panel: #f8fafc;
+    --accent: #0284c7;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 64px;
+  }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 28px; }
+  .app { font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--accent); margin: 0; }
+  h1 { font-size: 26px; line-height: 1.4; margin: 6px 0 8px; }
+  .meta { color: var(--sub); font-size: 14px; margin: 0; }
+  h2 {
+    font-size: 18px;
+    margin: 36px 0 10px;
+    padding-left: 10px;
+    border-left: 3px solid var(--accent);
+    line-height: 1.5;
+  }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 1.3em; margin: 0 0 12px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 12px 0 16px;
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 10px 0 16px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+  th { background: var(--panel); font-weight: 700; white-space: nowrap; }
+  a { color: var(--accent); word-break: break-all; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 13px; }
+  @media (max-width: 480px) {
+    h1 { font-size: 22px; }
+    table, thead, tbody, tr, th, td { display: block; }
+    thead { display: none; }
+    tr { border-bottom: 1px solid var(--line); padding: 6px 0; }
+    td { border: 0; padding: 3px 0; }
+    td:first-child { font-weight: 700; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="app">BodymakeCoach</p>
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">制定日：2026年12月11日　／　開発者：乾 孝久（Takahisa Inui）</p>
+  </header>
+
+  <p>
+    乾 孝久（以下「開発者」）は、iOS アプリ『BodymakeCoach』（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。
+    本アプリは、利用者の情報をできるだけ端末の中で扱い、必要最小限の情報だけを外部と同期する方針で設計しています。
+  </p>
+
+  <div class="card">
+    <p><strong>要点</strong></p>
+    <ul>
+      <li>ヘルスケア（Apple HealthKit）のデータは端末内でのみ処理し、外部サーバーへの送信、第三者への提供、広告への利用は一切行いません。</li>
+      <li>フレンド機能と協力レイド（合トレ）を使う場合のみ、表示名・招待コード・アバター・レイドの進行データを Apple の iCloud（CloudKit）に保存して同期します。</li>
+      <li>広告・行動分析（アナリティクス）・トラッキングのための SDK は使用していません。</li>
+    </ul>
+  </div>
+
+  <h2>1. Apple HealthKit（ヘルスケア）のデータ</h2>
+  <h3>読み取るデータと目的</h3>
+  <p>利用者が許可した場合に限り、次のデータをヘルスケアから読み取ります。</p>
+  <ul>
+    <li>睡眠、心拍変動（HRV）、安静時心拍数</li>
+    <li>歩数、消費エネルギー（アクティブ・安静時）</li>
+    <li>食事（摂取エネルギー・タンパク質・水分）</li>
+    <li>体重、体脂肪率</li>
+    <li>過去のワークアウト</li>
+  </ul>
+  <p>これらは、部位別の回復度、その日のコンディション、栄養の過不足を判定して画面に表示するためだけに使用します。</p>
+
+  <h3>書き込むデータと目的</h3>
+  <p>利用者が許可した場合に限り、本アプリで記録した筋力トレーニング・有酸素運動を、ワークアウトと推定消費カロリーとしてヘルスケアに保存します。</p>
+
+  <h3>取り扱いの制限</h3>
+  <ul>
+    <li>ヘルスケアから読み取ったデータは<strong>端末内でのみ処理</strong>し、開発者のサーバーや iCloud を含む外部へ送信しません。</li>
+    <li>第三者への提供・販売、広告、マーケティング、データ仲介業者への提供には一切利用しません。</li>
+    <li>許可はいつでも iPhone の「設定」＞「ヘルスケア」＞「データアクセスとデバイス」＞「BodymakeCoach」から変更・取り消しできます。</li>
+  </ul>
+
+  <h2>2. 端末内に保存するデータ</h2>
+  <p>
+    トレーニング記録（種目・重量・回数・有酸素の時間など）、プロフィール（名前・体重・目標体重）、相棒の育成状況、レイドの戦績は、利用者の端末内にのみ保存します。
+    これらを開発者が取得することはありません（端末のバックアップ設定により、利用者自身の iCloud バックアップに含まれる場合があります）。
+  </p>
+
+  <h2>3. iCloud（CloudKit）で同期するデータ</h2>
+  <p>
+    フレンド機能と協力レイド（合トレ）を提供するため、Apple が提供する CloudKit の公開データベース（iCloud Public Database）に次の情報を保存し、本アプリの利用者間で同期します。
+    iCloud にサインインしていない場合、これらの機能は使えず、情報も保存されません。
+  </p>
+  <table>
+    <thead>
+      <tr><th>情報</th><th>内容</th><th>目的</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>ユーザー識別子</td><td>CloudKit が発行する、アプリごとのランダムな利用者 ID（Apple ID のメールアドレスや氏名ではありません）</td><td>利用者の区別</td></tr>
+      <tr><td>表示名</td><td>本アプリで設定した名前</td><td>フレンド一覧・レイドでの表示</td></tr>
+      <tr><td>招待コード</td><td>自動発行される6桁の英数字</td><td>フレンド登録</td></tr>
+      <tr><td>アバター</td><td>選択中の相棒の種類</td><td>フレンド一覧・レイドでの表示</td></tr>
+      <tr><td>ブロックした利用者</td><td>ブロックした相手の利用者 ID</td><td>ブロック機能</td></tr>
+      <tr><td>フレンド関係</td><td>フレンド同士の利用者 ID の組と登録日時</td><td>フレンド機能</td></tr>
+      <tr><td>レイドルーム</td><td>ルーム番号、ボスの種類・HP、主催者と参加者の利用者 ID、有効期限</td><td>協力レイド</td></tr>
+      <tr><td>レイドの攻撃記録</td><td>種目名、重量×回数または有酸素の時間、ダメージ、会心の有無、日時、表示名、アバター</td><td>協力レイドの進行・ログ表示</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li>これらの情報は、本アプリの他の利用者が参照できる公開領域に保存されます。特にレイドの攻撃記録（種目・重量・回数）は、同じルームの参加者に表示されます。</li>
+    <li>データの保存・転送は Apple の iCloud 上で行われ、Apple のプライバシーポリシーに従って管理されます。</li>
+    <li>ヘルスケアのデータ（睡眠・心拍・食事・体重など）は CloudKit に保存しません。</li>
+    <li>フレンド機能・協力レイドを使わない場合でも、iCloud にサインインしている端末では、表示名・アバター・招待コードを含む公開プロフィールが自動的に作成されます。</li>
+  </ul>
+
+  <h2>4. 第三者提供・広告・トラッキング</h2>
+  <p>
+    開発者は、法令に基づく場合を除き、利用者の情報を第三者に提供・販売しません。
+    本アプリは広告を表示せず、利用者を他社のアプリやウェブサイトをまたいで追跡（トラッキング）することもありません。
+  </p>
+
+  <h2>5. 保存期間と削除</h2>
+  <ul>
+    <li>端末内のデータは、本アプリを削除すると端末から消去されます。履歴画面から個別のトレーニング記録を削除することもできます。</li>
+    <li>CloudKit に保存した情報のうち、自分が登録したフレンド関係はフレンド解除で、レイドの攻撃記録は該当セットの完了チェックを外すことで削除されます。ブロックした相手はお互いの一覧に表示されなくなります。</li>
+    <li>アプリ内の「フレンド・合トレ」画面 ＞「データの管理」＞「公開プロフィールを削除」から、CloudKit に保存した公開プロフィール（表示名・招待コード・アバター）、自分が登録したフレンド関係、合トレのルームと攻撃記録をいつでもまとめて削除できます。削除後は、利用者が再開を選ぶまで新しいデータは保存されません。</li>
+    <li>アプリから削除できない情報（相手が登録したフレンド関係に含まれる利用者 ID など）の削除をご希望の場合は、下記のお問い合わせ先までご連絡ください。ご本人であることを確認のうえ、速やかに削除します。</li>
+  </ul>
+
+  <h2>6. お子さまの利用</h2>
+  <p>本アプリは13歳未満のお子さまを対象としていません。13歳未満の方の情報であることが判明した場合は、速やかに削除します。</p>
+
+  <h2>7. 本ポリシーの変更</h2>
+  <p>本ポリシーの内容は、法令の変更や機能の追加に応じて改定することがあります。重要な変更がある場合は、本ページおよびアプリのアップデート情報でお知らせします。</p>
+
+  <h2>8. お問い合わせ</h2>
+  <div class="card">
+    <p>本ポリシーおよび情報の取り扱いに関するお問い合わせは、以下までお願いします。</p>
+    <ul>
+      <li>開発者：乾 孝久（Takahisa Inui）</li>
+      <!-- 公開前に、実際のリポジトリの Issues ページの URL に置き換えてください -->
+      <li>GitHub Issues：<a href="https://github.com/teatimes0420-droid/bodymakecoach-support/issues">https://github.com/teatimes0420-droid/bodymakecoach-support/issues</a></li>
+      <li>サポート窓口：GitHub Issues（上記リポジトリの Issues ページ）よりお問い合わせください</li>
+    </ul>
+  </div>
+
+  <footer>
+    &copy; 2026 Takahisa Inui. BodymakeCoach
+  </footer>
+</main>
+</body>
+</html>
